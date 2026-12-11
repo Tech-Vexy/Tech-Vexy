@@ -1,5 +1,7 @@
 # 👋 Hello, I'm Veldrine Evelia
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Tech-Vexy&theme=0)](https://git-wrapped.com/profiles/Tech-Vexy)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/veldrineevelia)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/EVeldrine)
 [![Facebook](https://img.shields.io/badge/Facebook-Follow-4267B2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/)
